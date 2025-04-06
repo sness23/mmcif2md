@@ -146,7 +146,7 @@ def main():
     with open(output_file, 'w') as f:
         f.write(markdown_content)
 
-    print(f"Header information extracted to {output_file}")
+    print(f"mmCIF information extracted to {output_file}")
 
 if __name__ == '__main__':
     main()
