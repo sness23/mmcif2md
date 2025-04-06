@@ -25,11 +25,17 @@ def extract_non_loop_items(data_block):
         "Structure Info": [
             "_symmetry.space_group_name_H-M",
             "_struct.title",
-            "_struct_keywords.text"
+            "_struct_keywords.text",
+            "_struct.pdbx_descriptor"
+        ],
+        "Resolution": [
+            "_refine_hist.d_res_high",
+            "_refine_hist.d_res_low"
         ],
         "Metadata": [
             "_audit_conform.dict_name", 
-            "_audit_conform.dict_version"
+            "_audit_conform.dict_version",
+            "_pdbx_database_status.recvd_initial_deposition_date"
         ]
     }
     
@@ -54,7 +60,7 @@ def extract_non_loop_items(data_block):
     
     return lines
 
-def extract_loop_category(data_block, category_name, friendly_title=None):
+def extract_loop_category(data_block, category_name, friendly_title=None, compact=False):
     """
     Extract all rows from a given header category (loop) and return as Markdown lines.
     """
@@ -67,7 +73,42 @@ def extract_loop_category(data_block, category_name, friendly_title=None):
     title = friendly_title or f"Category: {category_name}"
     lines.append(f"## {title}\n")
     
-    # Each row in the table corresponds to one record.
+    # Special case for citation_author and audit_author - make a compact list
+    if compact and (category_name == '_citation_author' or category_name == '_audit_author'):
+        # Group authors by citation_id for citation_author
+        if category_name == '_citation_author':
+            authors_by_citation = {}
+            # Get column indices from tags
+            tags_list = list(table.tags)
+            citation_id_idx = tags_list.index('_citation_author.citation_id')
+            name_idx = tags_list.index('_citation_author.name')
+            
+            for row in table:
+                citation_id = row[citation_id_idx]
+                name = row[name_idx]
+                
+                if citation_id not in authors_by_citation:
+                    authors_by_citation[citation_id] = []
+                authors_by_citation[citation_id].append(name)
+            
+            # Output grouped authors
+            for citation_id, authors in authors_by_citation.items():
+                lines.append(f"### Citation: {citation_id}")
+                lines.append("**Authors**: " + ", ".join(authors))
+                lines.append("")
+        else:  # audit_author is simpler - just a list of depositors
+            author_names = []
+            tags_list = list(table.tags)
+            name_idx = tags_list.index('_audit_author.name')
+            for row in table:
+                author_names.append(row[name_idx])
+            
+            lines.append("**Depositors**: " + ", ".join(author_names))
+            lines.append("")
+        
+        return lines
+    
+    # Standard processing for other categories or when compact=False
     for row_idx, row in enumerate(table):
         # Add horizontal line between entries
         if row_idx > 0:
@@ -138,7 +179,9 @@ def main():
     
     # Process each category with its friendly title
     for category, title in header_categories.items():
-        cat_lines = extract_loop_category(data_block, category, title)
+        # Use compact display for author categories
+        compact = category in ['_citation_author', '_audit_author']
+        cat_lines = extract_loop_category(data_block, category, title, compact)
         if cat_lines:
             markdown_lines.extend(cat_lines)
             markdown_lines.append("\n")

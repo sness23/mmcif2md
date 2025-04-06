@@ -24,12 +24,20 @@
 **Title**: ;X-RAY CRYSTAL STRUCTURE OF TEM-1 BETA LACTAMASE IN COMPLEX WITH A DESIGNED BORONIC ACID INHIBITOR (1R)-1-ACETAMIDO-2-(3-CARBOXYPHENYL)ETHANE BORONIC ACID
 ;
 **Text**: 'beta-lactamase, structure-based design, boronate inhibitor, HYDROLASE'
+**Pdbx_descriptor**: 'TEM-1 BETA LACTAMASE (E.C. 3.5.2.6) IN COMPLEX WITH (1R)-1-ACETAMIDO-2-(3-CARBOXYPHENYL)ETHANE BORONIC ACID'
+
+
+### Resolution
+
+**D_res_high**: 1.70
+**D_res_low**: 20.0
 
 
 ### Metadata
 
 **Dict_name**: mmcif_pdbx.dic
 **Dict_version**: 5.281
+**Recvd_initial_deposition_date**: 2000-04-06
 
 
 
@@ -92,156 +100,17 @@
 
 ## Authors
 
-### Entry 1
-**Citation_id**: primary
-**Name**: 'Ness, S.'
-**Ordinal**: 1
+### Citation: primary
+**Authors**: 'Ness, S.', 'Martin, R.', 'Kindler, A.M.', 'Paetzel, M.', 'Gold, M.', 'Jensen, S.E.', 'Jones, J.B.', 'Strynadka, N.C.'
 
-
----
-
-### Entry 2
-**Citation_id**: primary
-**Name**: 'Martin, R.'
-**Ordinal**: 2
-
-
----
-
-### Entry 3
-**Citation_id**: primary
-**Name**: 'Kindler, A.M.'
-**Ordinal**: 3
-
-
----
-
-### Entry 4
-**Citation_id**: primary
-**Name**: 'Paetzel, M.'
-**Ordinal**: 4
-
-
----
-
-### Entry 5
-**Citation_id**: primary
-**Name**: 'Gold, M.'
-**Ordinal**: 5
-
-
----
-
-### Entry 6
-**Citation_id**: primary
-**Name**: 'Jensen, S.E.'
-**Ordinal**: 6
-
-
----
-
-### Entry 7
-**Citation_id**: primary
-**Name**: 'Jones, J.B.'
-**Ordinal**: 7
-
-
----
-
-### Entry 8
-**Citation_id**: primary
-**Name**: 'Strynadka, N.C.'
-**Ordinal**: 8
-
-
----
-
-### Entry 9
-**Citation_id**: 1
-**Name**: 'Strynadka, N.C.J.'
-**Ordinal**: 9
-
-
----
-
-### Entry 10
-**Citation_id**: 1
-**Name**: 'Martin, R.'
-**Ordinal**: 10
-
-
----
-
-### Entry 11
-**Citation_id**: 1
-**Name**: 'Jensen, S.E.'
-**Ordinal**: 11
-
-
----
-
-### Entry 12
-**Citation_id**: 1
-**Name**: 'Gold, M.'
-**Ordinal**: 12
-
-
----
-
-### Entry 13
-**Citation_id**: 1
-**Name**: 'Jones, J.B.'
-**Ordinal**: 13
+### Citation: 1
+**Authors**: 'Strynadka, N.C.J.', 'Martin, R.', 'Jensen, S.E.', 'Gold, M.', 'Jones, J.B.'
 
 
 
 ## Depositors
 
-### Entry 1
-**Name**: 'Ness, S.'
-**Pdbx_ordinal**: 1
-
-
----
-
-### Entry 2
-**Name**: 'Martin, R.'
-**Pdbx_ordinal**: 2
-
-
----
-
-### Entry 3
-**Name**: 'Kindler, A.M.'
-**Pdbx_ordinal**: 3
-
-
----
-
-### Entry 4
-**Name**: 'Paetzel, M.'
-**Pdbx_ordinal**: 4
-
-
----
-
-### Entry 5
-**Name**: 'Gold, M.'
-**Pdbx_ordinal**: 5
-
-
----
-
-### Entry 6
-**Name**: 'Jones, J.B.'
-**Pdbx_ordinal**: 6
-
-
----
-
-### Entry 7
-**Name**: 'Strynadka, N.C.J.'
-**Pdbx_ordinal**: 7
+**Depositors**: 'Ness, S.', 'Martin, R.', 'Kindler, A.M.', 'Paetzel, M.', 'Gold, M.', 'Jones, J.B.', 'Strynadka, N.C.J.'
 
 
 
