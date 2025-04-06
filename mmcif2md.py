@@ -72,9 +72,9 @@ def extract_loop_category(data_block, category_name, friendly_title=None):
         # Add horizontal line between entries
         if row_idx > 0:
             lines.append("\n---\n")
-            
-        # Group data in a card-like format
-        lines.append("<div class='entry-card'>")
+        
+        # Start a new entry with indentation
+        lines.append("### Entry " + str(row_idx + 1))
         
         # table.tags is a list of tags (column names) for this loop.
         for tag, value in zip(table.tags, row):
@@ -86,9 +86,10 @@ def extract_loop_category(data_block, category_name, friendly_title=None):
             formatted_tag = tag.split(".")[-1].capitalize()
             
             # Add each tag-value pair on a new line with better formatting
-            lines.append(f"**{formatted_tag}**: {value}  ")
+            lines.append(f"**{formatted_tag}**: {value}")
         
-        lines.append("</div>")
+        # Add extra space after an entry
+        lines.append("")
     
     return lines
 
@@ -106,25 +107,8 @@ def main():
 
     markdown_lines = []
     
-    # Add CSS styling for better rendering
-    markdown_lines.append("""<style>
-    .entry-card {
-        background-color: #f8f9fa;
-        border-left: 3px solid #007bff;
-        padding: 12px;
-        margin-bottom: 15px;
-        border-radius: 4px;
-    }
-    h2 {
-        color: #0056b3;
-        border-bottom: 1px solid #dee2e6;
-        padding-bottom: 8px;
-    }
-    h3 {
-        color: #004085;
-        margin-top: 16px;
-    }
-</style>
+    # Add a description about the data
+    markdown_lines.append("""_This file contains structural information in a readable format extracted from an mmCIF file._
 """)
     
     # Add title
