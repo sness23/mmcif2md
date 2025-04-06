@@ -8,9 +8,29 @@ def extract_non_loop_items(data_block):
     """
     lines = []
     lines.append("## Non-loop Items\n")
-    # data_block.items returns a dict of {tag: value}
-    for tag, value in data_block.items():
-        lines.append(f"- **{tag}**: {value}")
+    
+    # Get common non-loop items
+    non_loop_tags = [
+        "_entry.id", 
+        "_audit_conform.dict_name", 
+        "_audit_conform.dict_version",
+        "_cell.length_a", 
+        "_cell.length_b", 
+        "_cell.length_c",
+        "_cell.angle_alpha", 
+        "_cell.angle_beta", 
+        "_cell.angle_gamma",
+        "_symmetry.space_group_name_H-M",
+        "_struct.title",
+        "_struct_keywords.text"
+    ]
+    
+    # Extract values for these tags
+    for tag in non_loop_tags:
+        value = data_block.find_value(tag)
+        if value:
+            lines.append(f"- **{tag}**: {value}")
+    
     return lines
 
 def extract_loop_category(data_block, category_name):
@@ -36,7 +56,7 @@ def extract_loop_category(data_block, category_name):
 
 def main():
     if len(sys.argv) < 2:
-        print("Usage: python extract_mmcif_header.py input_file.cif [output_file.md]")
+        print("Usage: python mmcif2md.py input_file.cif [output_file.md]")
         sys.exit(1)
 
     input_file = sys.argv[1]
@@ -54,7 +74,7 @@ def main():
     markdown_lines.append("\n")
 
     # Define a list of common header loop categories
-    header_loop_categories = ['_entry', '_struct', '_citation', '_exptl', '_database_2']
+    header_loop_categories = ['_database_2', '_citation', '_exptl', '_struct_ref', '_entity']
     for category in header_loop_categories:
         cat_lines = extract_loop_category(data_block, category)
         if cat_lines:
