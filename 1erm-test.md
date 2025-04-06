@@ -90,6 +90,161 @@
 
 
 
+## Authors
+
+### Entry 1
+**Citation_id**: primary
+**Name**: 'Ness, S.'
+**Ordinal**: 1
+
+
+---
+
+### Entry 2
+**Citation_id**: primary
+**Name**: 'Martin, R.'
+**Ordinal**: 2
+
+
+---
+
+### Entry 3
+**Citation_id**: primary
+**Name**: 'Kindler, A.M.'
+**Ordinal**: 3
+
+
+---
+
+### Entry 4
+**Citation_id**: primary
+**Name**: 'Paetzel, M.'
+**Ordinal**: 4
+
+
+---
+
+### Entry 5
+**Citation_id**: primary
+**Name**: 'Gold, M.'
+**Ordinal**: 5
+
+
+---
+
+### Entry 6
+**Citation_id**: primary
+**Name**: 'Jensen, S.E.'
+**Ordinal**: 6
+
+
+---
+
+### Entry 7
+**Citation_id**: primary
+**Name**: 'Jones, J.B.'
+**Ordinal**: 7
+
+
+---
+
+### Entry 8
+**Citation_id**: primary
+**Name**: 'Strynadka, N.C.'
+**Ordinal**: 8
+
+
+---
+
+### Entry 9
+**Citation_id**: 1
+**Name**: 'Strynadka, N.C.J.'
+**Ordinal**: 9
+
+
+---
+
+### Entry 10
+**Citation_id**: 1
+**Name**: 'Martin, R.'
+**Ordinal**: 10
+
+
+---
+
+### Entry 11
+**Citation_id**: 1
+**Name**: 'Jensen, S.E.'
+**Ordinal**: 11
+
+
+---
+
+### Entry 12
+**Citation_id**: 1
+**Name**: 'Gold, M.'
+**Ordinal**: 12
+
+
+---
+
+### Entry 13
+**Citation_id**: 1
+**Name**: 'Jones, J.B.'
+**Ordinal**: 13
+
+
+
+## Depositors
+
+### Entry 1
+**Name**: 'Ness, S.'
+**Pdbx_ordinal**: 1
+
+
+---
+
+### Entry 2
+**Name**: 'Martin, R.'
+**Pdbx_ordinal**: 2
+
+
+---
+
+### Entry 3
+**Name**: 'Kindler, A.M.'
+**Pdbx_ordinal**: 3
+
+
+---
+
+### Entry 4
+**Name**: 'Paetzel, M.'
+**Pdbx_ordinal**: 4
+
+
+---
+
+### Entry 5
+**Name**: 'Gold, M.'
+**Pdbx_ordinal**: 5
+
+
+---
+
+### Entry 6
+**Name**: 'Jones, J.B.'
+**Pdbx_ordinal**: 6
+
+
+---
+
+### Entry 7
+**Name**: 'Strynadka, N.C.J.'
+**Pdbx_ordinal**: 7
+
+
+
 ## Experimental Details
 
 ### Entry 1
@@ -142,5 +297,37 @@
 **Pdbx_description**: water
 **Formula_weight**: 18.015
 **Pdbx_number_of_molecules**: 137
+
+
+
+## Database Status
+
+### Entry 1
+**Status_code**: REL
+**Entry_id**: 1ERM
+**Recvd_initial_deposition_date**: 2000-04-06
+**Deposit_site**: RCSB
+**Process_site**: RCSB
+**Sg_entry**: .
+**Pdb_format_compatible**: Y
+
+
+
+## Related Entries
+
+### Entry 1
+**Db_name**: PDB
+**Db_id**: 1ERO
+**Details**: '1ERO contains the same protein in complex with a different boronate inhibitor.'
+**Content_type**: unspecified
+
+
+---
+
+### Entry 2
+**Db_name**: PDB
+**Db_id**: 1ERQ
+**Details**: '1ERQ contains the same protein in complex with a different boronate inhibitor.'
+**Content_type**: unspecified
 
 

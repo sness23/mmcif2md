@@ -127,9 +127,13 @@ def main():
     header_categories = {
         '_database_2': 'Database References',
         '_citation': 'Citations',
+        '_citation_author': 'Authors',
+        '_audit_author': 'Depositors',
         '_exptl': 'Experimental Details',
         '_struct_ref': 'Structural References',
-        '_entity': 'Molecular Entities'
+        '_entity': 'Molecular Entities',
+        '_pdbx_database_status': 'Database Status',
+        '_pdbx_database_related': 'Related Entries'
     }
     
     # Process each category with its friendly title
