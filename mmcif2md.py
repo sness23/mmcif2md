@@ -107,10 +107,6 @@ def main():
 
     markdown_lines = []
     
-    # Add a description about the data
-    markdown_lines.append("""_This file contains structural information in a readable format extracted from an mmCIF file._
-""")
-    
     # Add title
     structure_id = data_block.find_value("_entry.id") or "Unknown"
     title = data_block.find_value("_struct.title") or input_file
