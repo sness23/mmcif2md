@@ -86,7 +86,11 @@ def extract_loop_category(data_block, category_name, friendly_title=None):
             formatted_tag = tag.split(".")[-1].capitalize()
             
             # Add each tag-value pair on a new line with better formatting
-            lines.append(f"**{formatted_tag}**: {value}")
+            # For DOI fields, wrap in Obsidian-style links
+            if formatted_tag == "Pdbx_database_id_doi":
+                lines.append(f"**{formatted_tag}**: [[{value}]]")
+            else:
+                lines.append(f"**{formatted_tag}**: {value}")
         
         # Add extra space after an entry
         lines.append("")
